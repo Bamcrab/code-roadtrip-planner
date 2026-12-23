@@ -2,6 +2,8 @@
 
 A road trip planner built around one question: how far does a day really take you? Made with motorcycles in mind, works for any vehicle.
 
+**Live:** https://bamcrab.github.io/code-roadtrip-planner/
+
 ```
 npm install
 npm run dev      # http://localhost:5188

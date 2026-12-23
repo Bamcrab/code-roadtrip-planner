@@ -2,6 +2,8 @@
 
 Vite + React + TypeScript + zustand + MapLibre 6. Static, no backend. See README.md for behaviour.
 
+**`main` is production:** every push deploys to https://bamcrab.github.io/code-roadtrip-planner/ (public repo). Test before pushing, and commit only with the repo's noreply email.
+
 - `src/lib/` is the pure engine (tested in `engine.test.ts`). `src/view.ts` derives everything shown for the open trip. `src/store.ts` holds all edits; stop edits go through `edit()` so they get undo.
 - Miles and seconds internally; convert only in `format.ts`.
 - `limitPoint`, over-budget flags and `planSplits` must share `SLACK`.
